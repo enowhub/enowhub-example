@@ -1,0 +1,26 @@
+{
+  "name": "enowhub-example",
+  "version": "1.0.0",
+  "description": "Sample project for EnowHub infrastructure",
+  "main": "build.js",
+  "scripts": {
+    "build": "node build.js --all",
+    "build:all": "node build.js --all",
+    "build:game1": "node build.js --game game1",
+    "build:game2": "node build.js --game game2",
+    "dev": "node build.js --watch",
+    "clean": "node build.js --clean"
+  },
+  "keywords": [
+    "roblox",
+    "lua",
+    "exploit",
+    "sample"
+  ],
+  "author": "EnowHub",
+  "license": "MIT",
+  "dependencies": {
+    "chokidar": "^3.5.3",
+    "chalk": "^4.1.2"
+  }
+}
